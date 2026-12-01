@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Klama - matériel premium de boxe anglaise, thaïlandaise et kickboxing." />
+    <title>Klama — Équipement de boxe</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wghted@600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="announcement">
+      <p>Livraison offerte dès 80 € <span></span> Retours sous 30 jours</p>
+    </div>
+
+    <header class="header">
+      <a class="logo" href="#" aria-label="Klama accueil">KLAMA<span>.</span></a>
+      <nav class="nav" aria-label="Navigation principale">
+        <a href="#produits">Boxe anglaise</a>
+        <a href="#produits">Muay Thaï</a>
+        <a href="#produits">Protections</a>
+        <a href="#produits">Accessoires</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-button" type="button" aria-label="Rechercher" id="searchButton">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg>
+        </button>
+        <button class="icon-button cart-button" type="button" aria-label="Voir le panier" id="cartButton">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h2l2 10h9l2-7H7"/><circle cx="10" cy="19" r="1"/><circle cx="17" cy="19" r="1"/></svg>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <button class="menu-button" type="button" aria-label="Menu" id="menuButton">
+          <span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-content">
+          <p class="eyebrow">Nouvelle collection 2026</p>
+          <h1>DOMINE<br />CHAQUE <em>ROUND.</em></h1>
+          <p class="hero-copy">Du premier gant au dernier entraînement. Équipement conçu pour ceux qui ne reculent jamais.</p>
+          <a class="primary-button" href="#produits">Voir la collection <span>→</span></a>
+        </div>
+        <div class="hero-media">
+          <img src="https://images.unsplash.com/photo-1549719386-74dfcbf7dbed?auto=format&fit=crop&w=1400&q=85" alt="Boxeur s'entraînant sur des gants de frappe" />
+          <div class="hero-tag">
+            <span>01</span>
+            <p>Performance<br />sans compromis</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="categories" aria-label="Catégories">
+        <a class="category-card category-large" href="#produits" data-category="Gants">
+          <img src="https://images.unsplash.com/photo-1583473848882-f9a5bc7fd2ee?auto=format&fit=crop&w=900&q=85" alt="Gants de boxe rouges" />
+          <div class="category-overlay">
+            <p>01</p>
+            <h2>Gants de boxe</h2>
+            <span>Découvrir →</span>
+          </div>
+        </a>
+        <a class="category-card" href="#produits" data-category="Protections">
+          <img src="https://images.unsplash.com/photo-1517438322307-e67111335449?auto=format&fit=crop&w=900&q=85" alt="Équipement d'entraînement de boxe" />
+          <div class="category-overlay">
+            <p>02</p>
+            <h2>Protections</h2>
+            <span>Découvrir →</span>
+          </div>
+        </a>
+        <a class="category-card" href="#produits" data-category="Sacs">
+          <img src="https://images.unsplash.com/photo-1533689476487-034f57831a58?auto=format&fit=crop&w=900&q=85" alt="Sac de frappe dans une salle de boxe" />
+          <div class="category-overlay">
+            <p>03</p>
+            <h2>Sacs & Poire</h2>
+            <span>Découvrir →</span>
+          </div>
+        </a>
+      </section>
+
+      <section class="products" id="produits">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow dark">Les essentiels</p>
+            <h2>ÉQUIPEMENT <em>PHARE</em></h2>
+          </div>
+          <div class="filters" aria-label="Filtrer les produits">
+            <button class="filter active" type="button" data-filter="Tous">Tout</button>
+            <button class="filter" type="button" data-filter="Gants">Gants</button>
+            <button class="filter" type="button" data-filter="Protections">Protections</button>
+            <button class="filter" type="button" data-filter="Sacs">Sacs</button>
+          </div>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card" data-category="Gants">
+            <div class="product-image">
+              <span class="badge">Bestseller</span>
+              <img src="https://images.unsplash.com/photo-1583473848882-f9a5bc7fd2ee?auto=format&fit=crop&w=800&q=85" alt="Gants de boxe Pro Strike" />
+              <button class="quick-add" type="button" data-name="Gants Pro Strike" data-price="89">Ajouter au panier</button>
+            </div>
+            <div class="product-info">
+              <div>
+                <p>Gants de boxe</p>
+                <h3>Pro Strike 16 oz</h3>
+              </div>
+              <strong>89 €</strong>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="Protections">
+            <div class="product-image">
+              <span class="badge new">Nouveau</span>
+              <img src="https://images.unsplash.com/photo-1615117973927-4c7c6c8ed3db?auto=format&fit=crop&w=800&q=85" alt="Casque de protection de boxe" />
+              <button class="quick-add" type="button" data-name="Casque Core Shield" data-price="74">Ajouter au panier</button>
+            </div>
+            <div class="product-info">
+              <div>
+                <p>Protections</p>
+                <h3>Casque Core Shield</h3>
+              </div>
+              <strong>74 €</strong>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="Sacs">
+            <div class="product-image">
+              <img src="https://images.unsplash.com/photo-1533689476487-034f57831a58?auto=format&fit=crop&w=800&q=85" alt="Sac lourd de boxe" />
+              <button class="quick-add" type="button" data-name="Sac Heavy 45 kg" data-price="129">Ajouter au panier</button>
+            </div>
+            <div class="product-info">
+              <div>
+                <p>Sacs</p>
+                <h3>Heavy Bag 45 kg</h3>
+              </div>
+              <strong>129 €</strong>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="Gants">
+            <div class="product-image">
+              <img src="https://images.unsplash.com/photo-1583725548099-0d2fc9c19bd7?auto=format&fit=crop&w=800&q=85" alt="Bandages de boxe noirs" />
+              <button class="quick-add" type="button" data-name="Bandages Elite" data-price="19">Ajouter au panier</button>
+            </div>
+            <div class="product-info">
+              <div>
+                <p>Bandages</p>
+                <h3>Elite 4,5 m</h3>
+              </div>
+              <strong>19 €</strong>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="manifesto">
+        <div class="manifesto-content">
+          <p class="eyebrow">Notre engagement</p>
+          <h2>FABRIQUÉ POUR<br />DURER. <em>PENSÉ POUR TOI.</em></h2>
+          <p>Chez Klama, chaque produit est testé en véritable séance d'entraînement. Nos matériaux sont sélectionnés pour résister aux rounds les plus intenses.</p>
+          <a href="#" class="text-link">Découvrir notre histoire <span>→</span></a>
+        </div>
+        <div class="manifesto-image">
+          <img src="https://images.unsplash.com/photo-1552072092-7f9b8d63efcb?auto=format&fit=crop&w=1200&q=85" alt="Boxeur avec des gants de frappe" />
+        </div>
+      </section>
+
+      <section class="newsletter">
+        <div>
+          <p class="eyebrow">Accès anticipé</p>
+          <h2>JOINS LA TEAM.</h2>
+        </div>
+        <form id="newsletterForm">
+          <label class="sr-only" for="email">Adresse e-mail</label>
+          <input id="email" type="email" placeholder="Votre adresse e-mail" required />
+          <button type="submit" aria-label="S'inscrire">→</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <a class="logo footer-logo" href="#">KLAMA<span>.</span></a>
+      <p>© 2026 Klama Equipment</p>
+      <div>
+        <a href="#">Instagram</a>
+        <a href="#">TikTok</a>
+      </div>
+    </footer>
+
+    <div class="search-panel" id="searchPanel" aria-hidden="true">
+      <button type="button" id="closeSearch" aria-label="Fermer la recherche">×</button>
+      <label for="searchInput">Que cherchez-vous ?</label>
+      <input type="search" id="searchInput" placeholder="Gants, sacs, protections…" />
+    </div>
+
+    <aside class="cart-panel" id="cartPanel" aria-hidden="true">
+      <div class="cart-header">
+        <h2>Votre panier <span id="cartTitleCount">(0)</span></h2>
+        <button type="button" id="closeCart" aria-label="Fermer le panier">×</button>
+      </div>
+      <div class="cart-items" id="cartItems">
+        <p class="empty-cart">Votre panier est vide.</p>
+      </div>
+      <div class="cart-footer">
+        <div><span>Total</span><strong id="cartTotal">0 €</strong></div>
+        <button type="button" id="checkoutButton">Passer commande</button>
+      </div>
+    </aside>
+    <div class="overlay" id="overlay"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
